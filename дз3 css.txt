@@ -1,0 +1,44 @@
+styles3.css
+body {
+    font-size: 24px;
+}
+
+h1.red {
+    color: red;
+}
+
+h2.green {
+    color: green;
+}
+
+h3.italic {
+    font-style: italic;
+}
+
+p.bold {
+    font-weight: bold;
+}
+
+li.green {
+    color: green;
+}
+
+li.red {
+    color: red;
+}
+
+li.blue {
+    color: blue;
+}
+
+ul ol li.red {
+    color: red;
+}
+
+ul ol li.green {
+    color: green;
+}
+
+ul ol li.blue {
+    color: blue;
+}

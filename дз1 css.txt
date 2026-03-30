@@ -1,0 +1,16 @@
+styles1.css
+body {
+    font-size: 24px;
+}
+
+span.red {
+    color: red;
+}
+
+span.green {
+    color: green;
+}
+
+li.circle {
+    list-style-type: circle;
+}

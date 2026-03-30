@@ -1,0 +1,36 @@
+styles2.css
+body {
+    font-size: 24px;
+}
+
+p.red {
+    color: red;
+}
+
+p.bold {
+    font-weight: bold;
+}
+
+li.blue {
+    color: blue;
+}
+
+li.green {
+    color: green;
+}
+
+li.orange {
+    color: orange;
+}
+
+li.purple {
+    color: purple;
+}
+
+span.xxsmall { font-size: 10px; }
+span.xsmall { font-size: 14px; }
+span.small { font-size: 18px; }
+span.medium { font-size: 22px; }
+span.large { font-size: 26px; }
+span.xlarge { font-size: 30px; }
+span.xxlarge { font-size: 34px; }
